@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,50:123a5a,100:00b4d8&text=Zakaria%20Yosri&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Cybersecurity%20%7C%20Network%20Defense&descAlignY=62&descSize=17" width="100%" alt="Zakaria Yosri — Cybersecurity and Network Defense" />
 
-### Computer Engineering Student · Cybersecurity Learner · Network Defense
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00B4D8&center=true&vCenter=true&width=700&lines=Defending+Networks.+Securing+Systems.;Building+Practical+Cybersecurity+Labs.;Learning+%7C+Building+%7C+Defending" alt="Animated cybersecurity tagline" />
 
-Building practical security projects, learning through hands-on labs, and exploring defensive security and security operations.
+Computer Engineering student focused on cybersecurity, network defense, and security operations.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-yousri-85a588448/) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ZakariaYosri2) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zyousri.1@gmail.com) [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge)](https://www.credly.com/users/zakaria-yosri)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-yousri-85a588448/) [![Facebook](https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ZakariaYosri2) [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zyousri.1@gmail.com) [![Credly](https://img.shields.io/badge/Credly-Profile-FF6B00?style=for-the-badge)](https://www.credly.com/users/zakaria-yosri)
 
 </div>
 
@@ -23,8 +23,6 @@ Building practical security projects, learning through hands-on labs, and explor
 
 ## 🧰 Tech Stack & Security Tools
 
-### Languages & Platforms
-
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -36,37 +34,9 @@ Building practical security projects, learning through hands-on labs, and explor
 
 </div>
 
-### Kali & Security Toolkit
+**Kali & security toolkit:** Nmap · Metasploit Framework · Wireshark · Burp Suite · sqlmap · Gobuster · Nikto · John the Ripper · Hashcat · Hydra · Aircrack-ng · Netcat · tcpdump
 
-<div align="center">
-
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=linux&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![sqlmap](https://img.shields.io/badge/sqlmap-CC0000?style=for-the-badge&logo=databricks&logoColor=white)
-![Gobuster](https://img.shields.io/badge/Gobuster-222222?style=for-the-badge&logo=github&logoColor=white)
-![Nikto](https://img.shields.io/badge/Nikto-5A5A5A?style=for-the-badge&logo=linux&logoColor=white)
-![John the Ripper](https://img.shields.io/badge/John_the_Ripper-444444?style=for-the-badge&logo=linux&logoColor=white)
-![Hashcat](https://img.shields.io/badge/Hashcat-333333?style=for-the-badge&logo=linux&logoColor=white)
-![Hydra](https://img.shields.io/badge/Hydra-00599C?style=for-the-badge&logo=linux&logoColor=white)
-![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-0066CC?style=for-the-badge&logo=linux&logoColor=white)
-![Netcat](https://img.shields.io/badge/Netcat-555555?style=for-the-badge&logo=linux&logoColor=white)
-![tcpdump](https://img.shields.io/badge/tcpdump-4B5563?style=for-the-badge&logo=linux&logoColor=white)
-
-</div>
-
-### Lab Technologies
-
-<div align="center">
-
-![Mininet](https://img.shields.io/badge/Mininet-0078D4?style=for-the-badge&logo=linux&logoColor=white)
-![OpenFlow](https://img.shields.io/badge/OpenFlow-6A5ACD?style=for-the-badge&logo=opennetworkingfoundation&logoColor=white)
-![Modbus TCP](https://img.shields.io/badge/Modbus_TCP-E67E22?style=for-the-badge&logo=databricks&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-![IoT/OT Security](https://img.shields.io/badge/IoT%2FOT_Security-00897B?style=for-the-badge&logo=siemens&logoColor=white)
-
-</div>
+**Lab technologies:** Mininet · OpenFlow · Modbus TCP · MQTT · IoT/OT security
 
 ## 🚀 Featured Projects
 
@@ -95,7 +65,6 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 <summary><strong>Show selected credentials and training</strong> — 73 entries on LinkedIn</summary>
 
 ### Professional Programs & Foundations
-
 - **Google Cybersecurity Professional Certificate** — Google
 - **IBM Cybersecurity Analyst** — IBM / Coursera
 - **Cybersecurity Fundamentals** — IBM
@@ -106,7 +75,6 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 - **Cybersecurity Camp Completion** — GenZ Camp, 8-week program
 
 ### Network Defense & Security Operations
-
 - **Certified Network Security Practitioner (CNSP)** — The SecOps Group
 - **Network Security** — ISC2
 - **Advanced Network Security** — LearnQuest / Coursera
@@ -120,7 +88,6 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 - **Threat Alignment for Purple Teams** — AttackIQ
 
 ### Application Security, Threats & Specialized Topics
-
 - **API Penetration Testing** and **API Security Fundamentals** — APIsec University
 - **Metasploit for Beginners: Ethical Penetration Testing** — Coursera
 - **Ethical Hacker** — Cisco Networking Academy
@@ -142,16 +109,12 @@ Threat detection · Incident response · SOC operations · Practical network sec
 
 ## 🤝 Connect
 
+[LinkedIn](https://www.linkedin.com/in/zakaria-yousri-85a588448/) · [Facebook](https://www.facebook.com/ZakariaYosri2) · [Instagram](https://www.instagram.com/zakaria_yosri1)
+
+---
+
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-yousri-85a588448/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ZakariaYosri2)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zakaria_yosri1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zyousri.1@gmail.com)
-[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge)](https://www.credly.com/users/zakaria-yosri)
-
-</div>
-
-            *Always learning. Always building. Working safely and with authorization.*
+*Always learning. Always building. Working safely and with authorization.*
 
 </div>
