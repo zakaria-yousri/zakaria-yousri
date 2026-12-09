@@ -7,6 +7,7 @@
 Building practical security projects, learning through hands-on labs, and exploring defensive security and security operations.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/zakaria-yousri-85a588448/)
+🏅 [Credly Profile](https://www.credly.com/users/zakaria-yosri)
 
 </div>
 
@@ -52,9 +53,6 @@ Building practical security projects, learning through hands-on labs, and explor
 ## 📊 GitHub Activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zakaria-yousri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zakaria-yousri&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
 <img height="165" src="https://streak-stats.demolab.com?user=zakaria-yousri&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
