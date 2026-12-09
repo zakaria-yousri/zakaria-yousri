@@ -152,6 +152,6 @@ Threat detection · Incident response · SOC operations · Practical network sec
 
 </div>
 
-*Always learning. Always building. Working safely and with authorization.*
+            *Always learning. Always building. Working safely and with authorization.*
 
 </div>
