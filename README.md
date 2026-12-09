@@ -19,24 +19,55 @@ I'm a Computer Engineering student at King Salman International University with 
 | [file-integrity-watch](https://github.com/zakaria-yousri/file-integrity-watch) | Local SHA-256 file integrity baseline and change detector for authorized folders. |
 | [phish-awareness-lab](https://github.com/zakaria-yousri/phish-awareness-lab) | Credential-free phishing awareness lesson with fictional URLs and safe verification tips. |
 
-## Selected Security Credentials
+## Selected Cybersecurity Credentials & Training
 
-- **Google Cybersecurity Professional Certificate** — Google / Coursera
-- **IBM Cybersecurity Analyst Professional Certificate** — IBM / Coursera
+I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are selected credentials and training relevant to cybersecurity and network defense.
+
+### Professional Programs & Foundations
+
+- **Google Cybersecurity Professional Certificate** — Google
+- **IBM Cybersecurity Analyst** — IBM / Coursera
+- **Cybersecurity Fundamentals** — IBM
+- **Microsoft Azure Security Engineer Associate (AZ-500) Professional Certificate** — Microsoft / Coursera
+- **Junior Cybersecurity Analyst Career Path** — Cisco Networking Academy
+- **Introduction to Cyber Security** — New York University / TAG Cyber via Coursera
+- **Cybersecurity for Everyone** — University of Maryland
+- **Cybersecurity Camp Completion** — GenZ Camp, 8-week program
+
+### Network Defense & Security Operations
+
 - **Certified Network Security Practitioner (CNSP)** — The SecOps Group
+- **Network Security** — ISC2
+- **Advanced Network Security** — LearnQuest / Coursera
+- **Network Security Summer Training** — National Telecommunication Institute (NTI), 120 hours; score 96%
+- **Network Defense**, **Cyber Threat Management**, **Cybersecurity Essentials**, **Endpoint Security**, and **Network Support and Security** — Cisco Networking Academy
+- **Cybersecurity Operations Fundamentals** — Cisco / Coursera
 - **Security Operations Fundamentals** — Palo Alto Networks
+- **Data and Tools for Defense Analysts** — Splunk
+- **Endpoint Detection and Response**, **Cybersecurity Asset Management**, and **Cloud Agent** — Qualys
 - **Vulnerability Management Detection and Response (VMDR)** — Qualys
-- **API Penetration Testing** — APIsec University (12-hour certificate, Dec 2026)
-- **Introduction to Cyber Security** — New York University / TAG Cyber via Coursera (Mar 2025)
-- **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT Academy (Nov 2026; expires Nov 2027)
+- **Threat Alignment for Purple Teams** — AttackIQ
 
-[See all licenses and certifications on LinkedIn](https://www.linkedin.com/in/zakaria-yousri-85a588448/details/certifications/)
+### Application Security, Threats & Specialized Topics
+
+- **API Penetration Testing** and **API Security Fundamentals** — APIsec University
+- **Metasploit for Beginners: Ethical Penetration Testing** — Coursera
+- **Ethical Hacker** — Cisco Networking Academy
+- **Wireshark for Security: Detect Network Anomalies** — Coursera
+- **Kali Linux** — Board Infinity / Coursera
+- **Foundation Level Threat Intelligence Analyst** — arcX
+- **Digital Forensics Fundamentals** — Netriders
+- **Certified LLM Security Professional (CLLMSP)** and **Certified Cybersecurity Educator Professional (CCEP)** — Red Team Leaders
+- **Certified Online Fraud Prevention Specialist (COFPS)** — Hack & Fix
+- **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT Academy
+
+[View all 73 LinkedIn entries](https://www.linkedin.com/in/zakaria-yousri-85a588448/details/certifications/)
 
 ## Tools & Topics
 
 - **Languages:** Python, JavaScript, HTML/CSS, with coursework in C++ and Java
-- **Security:** Network defense, security operations, API penetration testing, critical infrastructure protection, log analysis, file integrity monitoring
-- **Labs:** IoT/OT security, Modbus TCP, MQTT, Mininet, OpenFlow
+- **Security:** Network defense, security operations, API security, endpoint security, vulnerability management, log analysis, and critical infrastructure protection
+- **Labs:** IoT/OT security, Modbus TCP, MQTT, Mininet, and OpenFlow
 
 ## Currently Learning
 
