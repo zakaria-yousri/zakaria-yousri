@@ -1,30 +1,70 @@
-# Hi, I'm Zakaria 👋
+<div align="center">
 
-### Computer Engineering Student | Cybersecurity | Network Defense
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,50:123a5a,100:00b4d8&text=Zakaria%20Yosri&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Cybersecurity%20%7C%20Network%20Defense&descAlignY=62&descSize=17" width="100%" alt="Zakaria Yosri — Cybersecurity and Network Defense" />
 
-I'm a Computer Engineering student at King Salman International University with a focused interest in cybersecurity, network defense, and security operations. I build practical projects and keep learning through coursework, hands-on training, and security labs.
+### Computer Engineering Student · Cybersecurity Learner · Network Defense
 
-[![GitHub](https://img.shields.io/badge/GitHub-zakaria--yousri-181717?style=flat&logo=github)](https://github.com/zakaria-yousri)
-[![Python](https://img.shields.io/badge/Python-projects-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/zakaria-yousri?tab=repositories&q=&language=python)
-[![Security](https://img.shields.io/badge/Focus-Network%20Defense-2ea44f?style=flat)](https://github.com/zakaria-yousri?tab=repositories)
+Building practical security projects, learning through hands-on labs, and exploring defensive security and security operations.
 
-## Featured Projects
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/zakaria-yousri-85a588448/)
 
-| Project | What it does |
-| --- | --- |
-| [ICS-Sentinel](https://github.com/zakaria-yousri/ICS-Sentinel) | Local industrial network security lab for Modbus TCP, EtherNet/IP, and MQTT, with policy enforcement and event evidence. |
-| [ZeroTrust-IoT](https://github.com/zakaria-yousri/ZeroTrust-IoT) | Zero Trust security framework for IoT networks using Mininet, OpenFlow, and Flask. |
-| [log-sentinel](https://github.com/zakaria-yousri/log-sentinel) | Local authentication log triage CLI with synthetic examples and analyst-friendly reports. |
-| [host-audit](https://github.com/zakaria-yousri/host-audit) | Read-only workstation baseline reviewer for an explicit JSON settings snapshot. |
-| [file-integrity-watch](https://github.com/zakaria-yousri/file-integrity-watch) | Local SHA-256 file integrity baseline and change detector for authorized folders. |
-| [phish-awareness-lab](https://github.com/zakaria-yousri/phish-awareness-lab) | Credential-free phishing awareness lesson with fictional URLs and safe verification tips. |
+</div>
 
-## Selected Cybersecurity Credentials & Training
+---
+
+## 👋 About Me
+
+- 🎓 Computer Engineering student at **King Salman International University**.
+- 🛡️ Focused on **network defense, security operations, API security, and critical infrastructure protection**.
+- 🧪 Building local, documented cybersecurity labs and defensive tools.
+- 📚 Continuing to learn threat detection, incident response, and SOC workflows.
+- 🏅 **73 credentials and training entries** listed on LinkedIn, including programs from Google, IBM, Cisco, and others.
+- 🔐 I use security tools only in authorized labs and environments.
+
+## 🧰 Tech Stack & Security Tools
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
+</div>
+
+**Kali & security toolkit:** Nmap · Metasploit Framework · Wireshark · Burp Suite · sqlmap · Gobuster · Nikto · John the Ripper · Hashcat · Hydra · Aircrack-ng · Netcat · tcpdump
+
+**Lab technologies:** Mininet · OpenFlow · Modbus TCP · MQTT · IoT/OT security
+
+## 🚀 Featured Projects
+
+| Project | Overview | Focus |
+| --- | --- | --- |
+| [ICS-Sentinel](https://github.com/zakaria-yousri/ICS-Sentinel) | Local industrial network security lab for Modbus TCP, EtherNet/IP, and MQTT, with policy enforcement and event evidence. | OT / Network Defense |
+| [ZeroTrust-IoT](https://github.com/zakaria-yousri/ZeroTrust-IoT) | Zero Trust security framework for IoT networks using Mininet, OpenFlow, and Flask. | IoT / Zero Trust |
+| [log-sentinel](https://github.com/zakaria-yousri/log-sentinel) | Local authentication log triage CLI with synthetic examples and analyst-friendly reports. | Blue Team / Logs |
+| [host-audit](https://github.com/zakaria-yousri/host-audit) | Read-only workstation baseline reviewer for an explicit JSON settings snapshot. | Host Security |
+| [file-integrity-watch](https://github.com/zakaria-yousri/file-integrity-watch) | Local SHA-256 file integrity baseline and change detector for authorized folders. | Python / Integrity |
+| [phish-awareness-lab](https://github.com/zakaria-yousri/phish-awareness-lab) | Credential-free phishing awareness lesson with fictional URLs and safe verification tips. | Awareness / Web |
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zakaria-yousri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zakaria-yousri&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+
+<img height="165" src="https://streak-stats.demolab.com?user=zakaria-yousri&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 🏅 Selected Cybersecurity Credentials & Training
 
 I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are selected credentials and training relevant to cybersecurity and network defense.
 
 ### Professional Programs & Foundations
-
 - **Google Cybersecurity Professional Certificate** — Google
 - **IBM Cybersecurity Analyst** — IBM / Coursera
 - **Cybersecurity Fundamentals** — IBM
@@ -35,7 +75,6 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 - **Cybersecurity Camp Completion** — GenZ Camp, 8-week program
 
 ### Network Defense & Security Operations
-
 - **Certified Network Security Practitioner (CNSP)** — The SecOps Group
 - **Network Security** — ISC2
 - **Advanced Network Security** — LearnQuest / Coursera
@@ -49,7 +88,6 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 - **Threat Alignment for Purple Teams** — AttackIQ
 
 ### Application Security, Threats & Specialized Topics
-
 - **API Penetration Testing** and **API Security Fundamentals** — APIsec University
 - **Metasploit for Beginners: Ethical Penetration Testing** — Coursera
 - **Ethical Hacker** — Cisco Networking Academy
@@ -61,23 +99,20 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 - **Certified Online Fraud Prevention Specialist (COFPS)** — Hack & Fix
 - **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT Academy
 
-[View all 73 LinkedIn entries](https://www.linkedin.com/in/zakaria-yousri-85a588448/details/certifications/)
+[🔗 View all 73 LinkedIn entries](https://www.linkedin.com/in/zakaria-yousri-85a588448/details/certifications/)
 
-## Tools & Topics
+## 🌱 Currently Learning
 
-- **Languages:** Python, JavaScript, HTML/CSS, with coursework in C++ and Java
-- **Security:** Network defense, security operations, API security, endpoint security, vulnerability management, log analysis, and critical infrastructure protection
-- **Kali Linux tools:** Nmap, Metasploit Framework, Wireshark, Burp Suite, sqlmap, Gobuster, Nikto, John the Ripper, Hashcat, Hydra, Aircrack-ng, Netcat, and tcpdump
-- **Labs:** IoT/OT security, Modbus TCP, MQTT, Mininet, and OpenFlow; authorized scanning, security testing, and analysis in controlled labs only
+Threat detection · Incident response · SOC operations · Practical network security
 
-## Currently Learning
+## 🤝 Connect
 
-Threat detection, incident response, SOC operations, and practical network security.
-
-## Learning & Safety
-
-My security projects are for learning and authorized lab use. I aim to keep examples safe, local, and clearly documented.
+[LinkedIn](https://www.linkedin.com/in/zakaria-yousri-85a588448/) · [Facebook](https://www.facebook.com/ZakariaYosri2) · [Instagram](https://www.instagram.com/zakaria_yosri1)
 
 ---
 
-*Always learning. Always building.*
+<div align="center">
+
+*Always learning. Always building. Working safely and with authorization.*
+
+</div>
