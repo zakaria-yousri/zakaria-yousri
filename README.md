@@ -67,7 +67,8 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 
 - **Languages:** Python, JavaScript, HTML/CSS, with coursework in C++ and Java
 - **Security:** Network defense, security operations, API security, endpoint security, vulnerability management, log analysis, and critical infrastructure protection
-- **Labs:** IoT/OT security, Modbus TCP, MQTT, Mininet, and OpenFlow
+- **Kali Linux tools:** Nmap, Metasploit Framework, Wireshark, Burp Suite, sqlmap, Gobuster, Nikto, John the Ripper, Hashcat, Hydra, Aircrack-ng, Netcat, and tcpdump
+- **Labs:** IoT/OT security, Modbus TCP, MQTT, Mininet, and OpenFlow; authorized scanning, security testing, and analysis in controlled labs only
 
 ## Currently Learning
 
