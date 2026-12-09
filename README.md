@@ -7,7 +7,7 @@
 Building practical security projects, learning through hands-on labs, and exploring defensive security and security operations.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/zakaria-yousri-85a588448/)
-[🏅 Credly Profile](https://www.credly.com/users/zakaria-yosri)
+[![Credly](https://img.shields.io/badge/Credly-Profile-FF6B00?style=for-the-badge)](https://www.credly.com/users/zakaria-yosri)
 
 </div>
 
@@ -65,9 +65,6 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 <details>
 <summary><strong>Show selected credentials and training</strong> — 73 entries on LinkedIn</summary>
 
-<details>
-<summary><strong>Show selected credentials and training</strong> — 73 entries on LinkedIn</summary>
-
 ### Professional Programs & Foundations
 - **Google Cybersecurity Professional Certificate** — Google
 - **IBM Cybersecurity Analyst** — IBM / Coursera
@@ -104,8 +101,6 @@ I have **73 entries** in LinkedIn's Licenses & Certifications section. Here are 
 - **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT Academy
 
 [🔗 View all 73 LinkedIn entries](https://www.linkedin.com/in/zakaria-yousri-85a588448/details/certifications/)
-
-</details>
 
 </details>
 
