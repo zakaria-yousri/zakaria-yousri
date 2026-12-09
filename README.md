@@ -6,7 +6,7 @@
 
 Computer Engineering student focused on cybersecurity, network defense, and security operations.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-yousri-85a588448/) [![Facebook](https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ZakariaYosri2) [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zyousri.1@gmail.com) [![Credly](https://img.shields.io/badge/Credly-Profile-FF6B00?style=for-the-badge)](https://www.credly.com/users/zakaria-yosri)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-yousri-85a588448/) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ZakariaYosri2) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zyousri.1@gmail.com) [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge)](https://www.credly.com/users/zakaria-yosri)
 
 </div>
 
@@ -34,9 +34,37 @@ Computer Engineering student focused on cybersecurity, network defense, and secu
 
 </div>
 
-**Kali & security toolkit:** Nmap · Metasploit Framework · Wireshark · Burp Suite · sqlmap · Gobuster · Nikto · John the Ripper · Hashcat · Hydra · Aircrack-ng · Netcat · tcpdump
+### Kali & Security Toolkit
 
-**Lab technologies:** Mininet · OpenFlow · Modbus TCP · MQTT · IoT/OT security
+<div align="center">
+
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=linux&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![sqlmap](https://img.shields.io/badge/sqlmap-CC0000?style=for-the-badge&logo=databricks&logoColor=white)
+![Gobuster](https://img.shields.io/badge/Gobuster-222222?style=for-the-badge&logo=github&logoColor=white)
+![Nikto](https://img.shields.io/badge/Nikto-5A5A5A?style=for-the-badge&logo=linux&logoColor=white)
+![John the Ripper](https://img.shields.io/badge/John_the_Ripper-444444?style=for-the-badge&logo=linux&logoColor=white)
+![Hashcat](https://img.shields.io/badge/Hashcat-333333?style=for-the-badge&logo=linux&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-00599C?style=for-the-badge&logo=linux&logoColor=white)
+![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-0066CC?style=for-the-badge&logo=linux&logoColor=white)
+![Netcat](https://img.shields.io/badge/Netcat-555555?style=for-the-badge&logo=linux&logoColor=white)
+![tcpdump](https://img.shields.io/badge/tcpdump-4B5563?style=for-the-badge&logo=linux&logoColor=white)
+
+</div>
+
+### Lab Technologies
+
+<div align="center">
+
+![Mininet](https://img.shields.io/badge/Mininet-0078D4?style=for-the-badge&logo=linux&logoColor=white)
+![OpenFlow](https://img.shields.io/badge/OpenFlow-6A5ACD?style=for-the-badge&logo=linux&logoColor=white)
+![Modbus TCP](https://img.shields.io/badge/Modbus_TCP-E67E22?style=for-the-badge&logo=linux&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![IoT/OT Security](https://img.shields.io/badge/IoT%2FOT_Security-00897B?style=for-the-badge&logo=linux&logoColor=white)
+
+</div>
 
 ## 🚀 Featured Projects
 
