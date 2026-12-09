@@ -1,12 +1,12 @@
 # Hi, I'm Zakaria 👋
 
-### Cybersecurity Student | Defensive Security | Security Tooling
+### Computer Engineering Student | Cybersecurity | Network Defense
 
-I'm a cybersecurity student building practical projects to learn how to monitor, assess, and improve security. I’m especially interested in network defense, industrial/OT security, and useful security tools.
+I'm a Computer Engineering student at King Salman International University with a focused interest in cybersecurity, network defense, and security operations. I build practical projects and keep learning through coursework, hands-on training, and security labs.
 
 [![GitHub](https://img.shields.io/badge/GitHub-zakaria--yousri-181717?style=flat&logo=github)](https://github.com/zakaria-yousri)
 [![Python](https://img.shields.io/badge/Python-projects-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/zakaria-yousri?tab=repositories&q=&language=python)
-[![Security](https://img.shields.io/badge/Focus-Defensive%20Security-2ea44f?style=flat)](https://github.com/zakaria-yousri?tab=repositories)
+[![Security](https://img.shields.io/badge/Focus-Network%20Defense-2ea44f?style=flat)](https://github.com/zakaria-yousri?tab=repositories)
 
 ## Featured Projects
 
@@ -21,6 +21,11 @@ I'm a cybersecurity student building practical projects to learn how to monitor,
 
 ## Selected Security Credentials
 
+- **Google Cybersecurity Professional Certificate** — Google / Coursera
+- **IBM Cybersecurity Analyst Professional Certificate** — IBM / Coursera
+- **Certified Network Security Practitioner (CNSP)** — The SecOps Group
+- **Security Operations Fundamentals** — Palo Alto Networks
+- **Vulnerability Management Detection and Response (VMDR)** — Qualys
 - **API Penetration Testing** — APIsec University (12-hour certificate, Dec 2026)
 - **Introduction to Cyber Security** — New York University / TAG Cyber via Coursera (Mar 2025)
 - **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT Academy (Nov 2026; expires Nov 2027)
@@ -30,12 +35,12 @@ I'm a cybersecurity student building practical projects to learn how to monitor,
 ## Tools & Topics
 
 - **Languages:** Python, JavaScript, HTML/CSS, with coursework in C++ and Java
-- **Security:** Defensive security, network security, API penetration testing, critical infrastructure protection, log analysis, file integrity monitoring
+- **Security:** Network defense, security operations, API penetration testing, critical infrastructure protection, log analysis, file integrity monitoring
 - **Labs:** IoT/OT security, Modbus TCP, MQTT, Mininet, OpenFlow
 
 ## Currently Learning
 
-Building small, documented security projects and strengthening my foundations in cybersecurity and networking.
+Threat detection, incident response, SOC operations, and practical network security.
 
 ## Learning & Safety
 
